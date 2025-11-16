@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light colors -->
+    <color name="light_primaryDark">#4E0D3A</color>
+    <color name="light_primary">#5D1049</color>
+    <color name="light_text">#FFFFFF</color>
+    <color name="light_background">#FFEAF3</color>
+
+    <!-- Dark colors -->
+    <color name="dark_primaryDark">#3700B3</color>
+    <color name="dark_primary">#6200EE</color>
+    <color name="dark_text">#FFFFFF</color>
+    <color name="dark_background">#3C3C50</color>
+</resources>

@@ -1,0 +1,17 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.ZakatGoldCalculator" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimaryDark">@color/dark_primaryDark</item>
+        <item name="colorPrimary">@color/dark_primary</item>
+        <item name="android:textColorPrimary">@color/dark_text</item>
+        <item name="android:colorBackground">@color/dark_background</item>
+    </style>
+
+    <style name="ToolbarStyle" parent="Widget.AppCompat.ActionBar">
+        <item name="android:textColorPrimary">@color/light_text</item>
+        <item name="android:textColorSecondary">@color/light_text</item>
+    </style>
+
+
+    <style name="Theme.ZakatGoldCalculator" parent="Base.Theme.ZakatGoldCalculator"/>
+</resources>
